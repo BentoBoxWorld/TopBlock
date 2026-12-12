@@ -5,21 +5,21 @@
 
 island:
   topblock:
-    description: "afficher le Top Dix de AOneBlock"
-    gui-title: "&a Top Ten"
-    gui-heading: "&6[name]: &B[rank]"
-    island-level: "&b Compte [count]"
+    description: "affiche le top 10 d'AOneBlock"
+    gui-title: "&a Top 10"
+    gui-heading: "&6[name] : &B[rank]"
+    island-level: "&b Total : [count]"
 
 
 topblock:
   gui:
     titles:
-      top: "&0&l Meilleures Îles"
+      top: "&0&l Meilleures îles"
       detail-panel: "&0&l Île de [name]"
-      value-panel: "&0&l Valeurs des Blocs"
+      value-panel: "&0&l Valeur des blocs"
     buttons:
       island:
-        empty: '&f&l [name]. place'
+        empty: '&f&l Place [name]'
         name: '&f&l [name]'
         description: |-
           [owner]
@@ -30,40 +30,40 @@ topblock:
         # Text that is replacing [name] if island do not have a name
         owners-island: 'Île de [player]'
         # Text for [owner] in description.
-        owner: '&7&l Propriétaire: &r&b [player]'
+        owner: '&7&l Propriétaire : &r&b [player]'
         # Title before listing members for [members] in description
-        members-title: '&7&l Membres:'
+        members-title: '&7&l Membres :'
         # List each member under the title for [members] in description
         member: "&b - [player]"
         # Name of unknown player.
         unknown: "inconnu"
         # Section for parsing [place]
-        place: '&7&o [number]. &r&7 place'
+        place: '&7 Place &r&7&o [number]'
         # Section for parsing [count]
-        count: '&7 Nombre de blocs: &o [number]'
+        count: '&7 Nombre de blocs : &o [number]'
         # Section for parsing [lifetime]
-        lifetime: '&7 Compte total: &o [number]'
+        lifetime: '&7 Total depuis le début : &o [number]'
       # Button that is used in multi-page GUIs which allows to return to previous page.
       previous:
-        name: '&f&l Page Précédente'
+        name: '&f&l Page précédente'
         description: |-
           &7 Aller à la page [number]
       # Button that is used in multi-page GUIs which allows to go to next page.
       next:
-        name: '&f&l Page Suivante'
+        name: '&f&l Page suivante'
         description: |-
           &7 Aller à la page [number]
     tips:
-      click-to-view: '&e Cliquez &7 pour voir.'
-      click-to-previous: '&e Cliquez &7 pour voir la page précédente.'
-      click-to-next: '&e Cliquez &7 pour voir la page suivante.'
-      click-to-select: '&e Cliquez &7 pour sélectionner.'
-      left-click-to-cycle-up: '&e Clic Gauche &7 pour monter.'
-      right-click-to-cycle-down: '&e Clic Droit &7 pour descendre.'
-      left-click-to-change: '&e Clic Gauche &7 pour modifier.'
-      right-click-to-clear: '&e Clic Droit &7 pour effacer.'
-      click-to-asc: '&e Cliquez &7 pour trier par ordre croissant.'
-      click-to-desc: '&e Cliquez &7 pour trier par ordre décroissant.'
+      click-to-view: '&e Clique &7 pour voir.'
+      click-to-previous: '&e Clique &7 pour voir la page précédente.'
+      click-to-next: '&e Clique &7 pour voir la page suivante.'
+      click-to-select: '&e Clique &7 pour sélectionner.'
+      left-click-to-cycle-up: '&e Clic gauche &7 pour faire défiler vers le haut.'
+      right-click-to-cycle-down: '&e Clic droit &7 pour faire défiler vers le bas.'
+      left-click-to-change: '&e Clic gauche &7 pour modifier.'
+      right-click-to-clear: '&e Clic droit &7 pour effacer.'
+      click-to-asc: '&e Clique &7 pour trier par ordre croissant.'
+      click-to-desc: '&e Clique &7 pour trier par ordre décroissant.'
       click-to-warp: '&e Clique &7 pour te téléporter.'
-      click-to-visit: '&e Cliquez &7 pour visiter.'
-      right-click-to-visit: '&e Clic Droit &7 pour visiter.'
+      click-to-visit: '&e Clique &7 pour visiter.'
+      right-click-to-visit: '&e Clic droit &7 pour visiter.'
